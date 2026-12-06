@@ -1,11 +1,11 @@
 
 <div align="center">
-    <a href="https://github.com/Edesalher/Edesalher/blob/main/README.md">🇺🇸 English</a
+    <a href="https://github.com/Edesalher/Edesalher/blob/main/README.md">🇺🇸 English</a>
 </div>
 
 <!--# Hola! 👋 Soy Edwing-->
 <div align="center">
-    <h1 style="text-align: center;">Hola! 👋 Soy Edwing</h1>
+    <h1>Hola! 👋 Soy Edwing</h1>
 </div>
 
 ## 👤 Sobre mí
