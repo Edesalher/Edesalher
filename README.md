@@ -1,9 +1,11 @@
+<div align="center">
+    [🇺🇸 English](README.md) | [🇪🇸 Español](README.es.md)
+</div>
 
 <!--# Hi there! 👋 I'm Edwing-->
 <div align="center">
   <h1 style="text-align: center;">Hi there! 👋 I'm Edwing</h1>
 </div>
-
 
 ## 👤 About Me
 
