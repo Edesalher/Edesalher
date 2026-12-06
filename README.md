@@ -23,9 +23,9 @@ I'm currently transitioning into Data Analytics, strengthening my technical and 
 ## 📂 Projects
 
 | **Name**                          | **Description**                                                                           |
-|-----------------------------------|-------------------------------------------------------------------------------------------|
-| SQL Practice for Data Analysis    | SQL exercises focused on data exploration, business metrics, and interpreting results.    |
-| Python Practice for Data Analysis | Hands-on Python exercises focused on developing data analysis and problem-solving skills. |
+|:----------------------------------|:------------------------------------------------------------------------------------------|
+| <a href="https://github.com/Edesalher/sql-practice-data-analysis">SQL Practice for Data Analysis</a> | SQL exercises focused on data exploration, business metrics, and interpreting results.    |
+| <a href="https://github.com/Edesalher/python-practice-data-analysis">Python Practice for Data Analysis</a> | Hands-on Python exercises focused on developing data analysis and problem-solving skills. |
 
 ## 📚 Currently Learning
 
