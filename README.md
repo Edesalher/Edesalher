@@ -22,11 +22,10 @@ I'm currently transitioning into Data Analytics, strengthening my technical and 
 
 ## 📂 Projects
 
-### SQL Practice for Data Analysis
-SQL exercises focused on data exploration, business metrics, and interpreting results.
-
-### Python Practice for Data Analysis
-Hands-on Python exercises focused on developing data analysis and problem-solving skills.
+| **Name**                          | **Description**                                                                           |
+|-----------------------------------|-------------------------------------------------------------------------------------------|
+| SQL Practice for Data Analysis    | SQL exercises focused on data exploration, business metrics, and interpreting results.    |
+| Python Practice for Data Analysis | Hands-on Python exercises focused on developing data analysis and problem-solving skills. |
 
 ## 📚 Currently Learning
 
