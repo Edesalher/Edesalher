@@ -1,7 +1,9 @@
 
-# Hi there! 👋 I'm Edwing
+<!--# Hi there! 👋 I'm Edwing-->
+<h1 style="text-align: center;">Hi there! 👋 I'm Edwing</h1>
 
-## About Me
+
+## 👤 About Me
 
 I'm a professional with over 3 years of experience in technical support and operations within the healthcare software industry, including nearly 2 years leading a support team.
 
