@@ -1,6 +1,8 @@
 
 <!--# Hi there! 👋 I'm Edwing-->
-<h1 style="text-align: center;">Hi there! 👋 I'm Edwing</h1>
+<div align="center">
+  <h1 style="text-align: center;">Hi there! 👋 I'm Edwing</h1>
+</div>
 
 
 ## 👤 About Me
