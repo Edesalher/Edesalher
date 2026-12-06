@@ -1,6 +1,6 @@
 
 <div align="center">
-    [🇺🇸 English](README.md) | [🇪🇸 Español](README.es.md)
+    <a href="https://github.com/Edesalher/Edesalher/blob/main/README.md">🇺🇸 English</a
 </div>
 
 <!--# Hola! 👋 Soy Edwing-->
