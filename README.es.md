@@ -27,6 +27,7 @@ Actualmente, estoy realizando una transición hacia el análisis de datos (Data 
 
 | **Nombre**                          | **Descripción**                                                                           |
 |:----------------------------------|:------------------------------------------------------------------------------------------|
+| <a href="https://github.com/Edesalher/customer-sales-analysis-sql-excel">Customer Sales Analysis</a> | Análisis de distribución de ventas de una Superstore |
 | <a href="https://github.com/Edesalher/sql-practice-data-analysis">SQL Practice for Data Analysis</a> | Ejercicios de SQL centrados en la exploración de datos, métricas comerciales e interpretación de resultados.    |
 | <a href="https://github.com/Edesalher/python-practice-data-analysis">Python Practice for Data Analysis</a> | Ejercicios prácticos en Python centrados en desarrollar habilidades de análisis de datos y resolución de problemas. |
 
