@@ -26,6 +26,7 @@ I'm currently transitioning into Data Analytics, strengthening my technical and 
 
 | **Name**                          | **Description**                                                                           |
 |:----------------------------------|:------------------------------------------------------------------------------------------|
+| <a href="https://github.com/Edesalher/customer-sales-analysis-sql-excel">Customer Sales Analysis</a> | Analysis of sales distribution in a Superstore. |
 | <a href="https://github.com/Edesalher/sql-practice-data-analysis">SQL Practice for Data Analysis</a> | SQL exercises focused on data exploration, business metrics, and interpreting results.    |
 | <a href="https://github.com/Edesalher/python-practice-data-analysis">Python Practice for Data Analysis</a> | Hands-on Python exercises focused on developing data analysis and problem-solving skills. |
 
